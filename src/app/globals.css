@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --brand:        #1A1A2E;
+    --accent:       #5B52E0;
+    --accent-light: #EBE9FF;
+    --surface:      #F7F7FA;
+    --border:       #E8E5E0;
+    --radius:       14px;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+
+  /* Scrollbar */
+  ::-webkit-scrollbar { width: 6px; height: 6px; }
+  ::-webkit-scrollbar-track { background: transparent; }
+  ::-webkit-scrollbar-thumb { background: #d1d0c8; border-radius: 3px; }
+  ::-webkit-scrollbar-thumb:hover { background: #b4b2a9; }
+}
+
+@layer components {
+  /* Dropzone animasyonu */
+  .upload-zone-active {
+    @apply border-accent bg-accent/5 scale-[1.01] transition-all;
+  }
+
+  /* Render step progress */
+  .step-tag-done {
+    @apply bg-green-50 border-green-200 text-green-700;
+  }
+
+  .step-tag-active {
+    @apply bg-violet-50 border-violet-200 text-violet-700;
+  }
+
+  /* Scene card hover */
+  .scene-card-selected {
+    @apply ring-2 ring-accent ring-offset-2;
+  }
+}
+
+@layer utilities {
+  .text-balance { text-wrap: balance; }
+}

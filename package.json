@@ -1,0 +1,43 @@
+{
+  "name": "vizual",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "type-check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "next": "14.2.0",
+    "react": "^18",
+    "react-dom": "^18",
+    "@supabase/supabase-js": "^2.43.0",
+    "@supabase/ssr": "^0.3.0",
+    "fal-ai": "^0.7.0",
+    "stripe": "^15.0.0",
+    "@stripe/stripe-js": "^3.0.0",
+    "zustand": "^4.5.0",
+    "react-dropzone": "^14.2.0",
+    "sharp": "^0.33.0",
+    "colorthief": "^2.4.0",
+    "clsx": "^2.1.0",
+    "tailwind-merge": "^2.2.0",
+    "lucide-react": "^0.363.0",
+    "react-hot-toast": "^2.4.1",
+    "framer-motion": "^11.0.0",
+    "zod": "^3.22.0"
+  },
+  "devDependencies": {
+    "typescript": "^5",
+    "@types/node": "^20",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "tailwindcss": "^3.4.0",
+    "postcss": "^8",
+    "autoprefixer": "^10.0.1",
+    "eslint": "^8",
+    "eslint-config-next": "14.2.0"
+  }
+}
